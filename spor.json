@@ -8,11 +8,11 @@
     "news": "Sailing: knots, wind, tacks and gybes on every trip. Send feedback from Settings. New hiking icon."
   },
   "everyone": {
-    "code": 21,
-    "name": "0.11.2",
-    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.11.2/spor.apk",
-    "bytes": 83327071,
-    "sha256": "37f39533aa37de2c89b310d7c54ebbcdfcf76c7a9b321a21262d2ce5f9e635db",
-    "news": "Settings now says what's new in the version you have."
+    "code": 23,
+    "name": "0.12.0",
+    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.0/spor.apk",
+    "bytes": 83409823,
+    "sha256": "32ff1f3ebdc97a422d0124206292145db109b913f422281fd6303ba21c6ea688",
+    "news": "Sailing: knots, wind, tacks and gybes on every trip. Send feedback from Settings. New hiking icon."
   }
 }
