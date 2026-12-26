@@ -1,10 +1,10 @@
 {
   "first": {
-    "code": 20,
-    "name": "0.11.1",
-    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.11.1/spor.apk",
+    "code": 21,
+    "name": "0.11.2",
+    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.11.2/spor.apk",
     "bytes": 83327071,
-    "sha256": "57e3dfe64149bf3a7e23cf2396dd308d5c30207c1b0ef207a8882b310913ea97",
-    "news": "The first version that updates itself."
+    "sha256": "37f39533aa37de2c89b310d7c54ebbcdfcf76c7a9b321a21262d2ce5f9e635db",
+    "news": "Settings now says what's new in the version you have."
   }
 }
