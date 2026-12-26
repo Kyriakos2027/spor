@@ -8,11 +8,11 @@
     "news": "Updating is now one button, and it always gets the newest version."
   },
   "everyone": {
-    "code": 23,
-    "name": "0.12.0",
-    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.0/spor.apk",
+    "code": 24,
+    "name": "0.12.1",
+    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.1/spor.apk",
     "bytes": 83409823,
-    "sha256": "32ff1f3ebdc97a422d0124206292145db109b913f422281fd6303ba21c6ea688",
-    "news": "Sailing: knots, wind, tacks and gybes on every trip. Send feedback from Settings. New hiking icon."
+    "sha256": "b9e25ecb9bb5dce9ccff07498f98175ad04009a94bbeabc15582f4e4913a47aa",
+    "news": "Updating is now one button, and it always gets the newest version."
   }
 }
