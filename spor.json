@@ -8,11 +8,11 @@
     "news": "Your latest activity is always the first card. Runs show elevation, and their kilometre times, pace and heart rate now match your watch."
   },
   "everyone": {
-    "code": 24,
-    "name": "0.12.1",
-    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.1/spor.apk",
+    "code": 25,
+    "name": "0.12.2",
+    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.2/spor.apk",
     "bytes": 83409823,
-    "sha256": "b9e25ecb9bb5dce9ccff07498f98175ad04009a94bbeabc15582f4e4913a47aa",
-    "news": "Updating is now one button, and it always gets the newest version."
+    "sha256": "84d86dd9a15ff38e74a2ca6619c6a5f3bde8db94e57f6fc2ede9f49877502981",
+    "news": "Your latest activity is always the first card. Runs show elevation, and their kilometre times, pace and heart rate now match your watch."
   }
 }
