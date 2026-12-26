@@ -1,11 +1,11 @@
 {
   "first": {
-    "code": 21,
-    "name": "0.11.2",
-    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.11.2/spor.apk",
-    "bytes": 83327071,
-    "sha256": "37f39533aa37de2c89b310d7c54ebbcdfcf76c7a9b321a21262d2ce5f9e635db",
-    "news": "Settings now says what's new in the version you have."
+    "code": 22,
+    "name": "0.11.3",
+    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.11.3/spor.apk",
+    "bytes": 83343455,
+    "sha256": "9246017b1aa8f6da8ab8d201eadfa14c825ec152d0cd8c936f75854e6426b5c4",
+    "news": "Your latest activity comes first, routes are compared fairly, and updating is easier."
   },
   "everyone": {
     "code": 21,
