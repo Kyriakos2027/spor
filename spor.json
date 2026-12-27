@@ -1,11 +1,11 @@
 {
   "first": {
-    "code": 25,
-    "name": "0.12.2",
-    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.2/spor.apk",
-    "bytes": 83409823,
-    "sha256": "84d86dd9a15ff38e74a2ca6619c6a5f3bde8db94e57f6fc2ede9f49877502981",
-    "news": "Your latest activity is always the first card. Runs show elevation, and their kilometre times, pace and heart rate now match your watch."
+    "code": 27,
+    "name": "0.12.4",
+    "url": "https://github.com/Kyriakos2027/spor/releases/download/v0.12.4/spor.apk",
+    "bytes": 83459835,
+    "sha256": "d251fb01af147bc204e9c33522cfb272df362de0fb6218d932c20571bcff7e9f",
+    "news": "You can delete an activity: scroll to the bottom of its page. The home-screen widget can be glass on Samsung phones."
   },
   "everyone": {
     "code": 25,
